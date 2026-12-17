@@ -10,7 +10,9 @@ Works EAC/BE (VGK SHOULD WORK ALSO).
 
 Any low quality firmware being advertised as good will be reviewed and leaked here.
 
-## MOSER
+## MOSER MARKET
+
+**High quality firmware at cheap prices.**
 
 **Discord**
 https://discord.gg/moser
