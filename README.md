@@ -1,21 +1,35 @@
-# FREE DMA FIRMWARE 
+# FREE DMA FIRMWARE
 
 ## Intel(R) Ethernet Controller X710 for 10GBASE-T
 
-I've been seeing way too many sellers selling this garbage and advertising it as premium firmware.
+I've been seeing way too many sellers advertising low quality firmware as premium products.
 
-Works EAC/BE (VGK SHOULD WORK ALSO).
+## ⚠️ WARNING
+
+Be especially careful when purchasing firmware based on the following devices:
+
+- Renesas Electronics µPD720201 USB 3.0 Host Controller
+- Blackmagic Design DeckLink Quad HDMI Recorder
+- Intel® Ethernet Converged Network Adapter X540-T1
+- Marvell 10GbE NICs 
+- Texas Instruments
+- Blackmagic DeckLink SDI 
+- Sound Blaster AE9 ETC literally any Soundblaster device
+
+Publicly available firmware should not be advertised as exclusive premium firmware. Always verify what you are actually paying for.
 
 ## MORE COMING SOON
 
-Any low quality firmware being advertised as good will be reviewed and leaked here.
+More firmware reviews and publicly available resources will be added to this repository whenever I have time.
 
 ## MOSER MARKET
 
-**High quality firmware at cheap prices.**
+**High quality firmware at affordable prices.**
 
 **Discord**
+
 https://discord.gg/moser
 
 **Website**
+
 https://mosershop.cc
