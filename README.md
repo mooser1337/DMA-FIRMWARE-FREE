@@ -2,7 +2,7 @@
 
 ## Intel(R) Ethernet Controller X710 for 10GBASE-T
 
-I've been seeing way too many sellers advertising low quality firmware as premium products.
+I've been seeing way too many sellers advertising/selling low quality firmware as premium good product xD.
 
 ## ⚠️ WARNING
 
