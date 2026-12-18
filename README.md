@@ -25,10 +25,6 @@ Publicly available firmware should not be advertised as premium firmware. Always
 
 More firmware reviews and publicly available resources will be added to this repository whenever I have time.
 
-## MOSER MARKET
-
-**High quality firmware at affordable prices.**
-
 **Discord**
 
 https://discord.gg/moser
