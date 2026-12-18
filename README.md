@@ -5,6 +5,7 @@
 I've been seeing way too many sellers advertising/selling low quality firmware as premium good product xD.
 
 **WORKS ON EAC / BE / (VGK IDK SHOULD USE AT YOUR OWN RISK!)**
+
 **VT-D / SVM IOMMU TPM 2.0 SECURE BOOT IOMMU SUPPORTED**
 ## ⚠️ WARNING
 
