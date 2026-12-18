@@ -16,7 +16,7 @@ Be especially careful when purchasing firmware based on the following devices:
 - Blackmagic DeckLink SDI 
 - Sound Blaster AE9 ETC literally any Soundblaster device
 
-Publicly available firmware should not be advertised as exclusive premium firmware. Always verify what you are actually paying for.
+Publicly available firmware should not be advertised as premium firmware. Always verify what you are actually paying for.
 
 ## MORE COMING SOON
 
